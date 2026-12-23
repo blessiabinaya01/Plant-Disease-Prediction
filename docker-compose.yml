@@ -1,0 +1,12 @@
+services:
+  plant-disease-app:
+    build: .
+    image: plant-disease-app:latest
+    container_name: plant-disease-app
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
+    volumes:
+      - plant_uploads:/app/static/uploads
+volumes:
+  plant_uploads:
